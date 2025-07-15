@@ -6,7 +6,7 @@ Welcome to the JPA-JOOQ-Template Cookbook! This comprehensive guide contains pra
 
 | # | Use Case | Description | Performance Impact | Wiki Page |
 |---|----------|-------------|-------------------|-----------|
-| 1 | [**Transaction Boundaries**](Transaction-Boundaries) | Avoid long-running transactions that hold database connections | 🚀 **High** - Prevents connection pool exhaustion | [View Details](Transaction-Boundaries) |
+| 1 | **Transaction Boundaries** | Avoid long-running transactions that hold database connections | 🚀 **High** - Prevents connection pool exhaustion | [View Details](Transaction-Boundaries) |
 | 2 | **Entity References** | Use `getReferenceById()` instead of `findById()` for relationships | ⚡ **Medium** - Eliminates unnecessary SELECT queries | [View Details](Entity-References) |
 | 3 | **Dynamic Projections** | Single generic method for all projection types | 🛠️ **Low** - Improves maintainability and code organization | [View Details](Dynamic-Projections) |
 
